@@ -1,4 +1,4 @@
-# Contents
+# Home Page Contents
 
 ### Intro Header
 
