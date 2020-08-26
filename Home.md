@@ -10,7 +10,7 @@ Gallery of sites, show details on hovering over an image
 
 ### Explore
 
-Slider of Blog posts
+Slider for Blog posts
 
 ### Hotels
 
